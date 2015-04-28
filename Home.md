@@ -41,8 +41,8 @@ $(function(){
   ]).then(function(tmp){
     var balloonDir = tmp[0];
     var shellDir = tmp[1];
-    var shell = new cuttlebone.Shell.Shell(shellDir);
-    var balloon = new cuttlebone.Shell.Balloon(balloonDir);
+    var shell = new cuttlebone.Shell(shellDir);
+    var balloon = new cuttlebone.Balloon(balloonDir);
     return Promise.all([shell.load(), balloon.load()]);
   }).then(function(tmp) {
     var balloon = tmp[0];
@@ -65,4 +65,4 @@ cd cuttlebone
 npm run init
 ```
 
-and open localhost:8888/test/
+and open [localhost:8888/test/](http://localhost:8888/test/)
