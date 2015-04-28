@@ -1,4 +1,10 @@
-# how to use
+# cuttlebone
+cuttleboneは伺かのシェル描画エンジンです。
+旧[Named.js](https://github.com/Ikagaka/Named.js/)と
+旧[Shell.js](https://github.com/Ikagaka/Shell.js/)と
+旧[Balloon.js](https://github.com/Ikagaka/Balloon.js/)が統合されてcuttleboneになりました。
+
+# 使い方
 ```bash
 mkdir helloworld
 cd helloworld
@@ -11,7 +17,7 @@ bower install zepto
 touch index.html
 ```
 
-write `index.html` like this
+烏賊の内容が`index.html`でゴーストを表示するための最小のサンプルコードです。
 
 ```html
 <script src="bower_components/bluebird/js/browser/bluebird.min.js"></script>
@@ -57,7 +63,7 @@ $(function(){
 </script>
 ```
 
-# how to build
+# ビルド方法
 
 ```bash
 git clone https://github.com/Ikagaka/cuttlebone.git
@@ -65,4 +71,4 @@ cd cuttlebone
 npm run init
 ```
 
-and open [localhost:8888/test/](http://localhost:8888/test/)
+そして[localhost:8888/test/](http://localhost:8888/test/)を開いてください。
