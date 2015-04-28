@@ -1,26 +1,4 @@
-# Shell.js
-
-以下のライブラリに依存しています。
-
-+ [Nar.js](https://github.com/Ikagaka/Nar.js )
-+ [surfaces_txt2yaml](https://github.com/Narazaka/surfaces_txt2yaml )
-+ [underscore](http://underscorejs.org )
-+ [zepto](http://zeptojs.com/ )
-
-```html
-<script src="./node_modules/ikagaka.nar.js/node_modules/encoding-japanese/encoding.js"></script>
-<script src="./node_modules/ikagaka.nar.js/vendor/jszip.min.js"></script>
-<script src="./node_modules/ikagaka.nar.js/vendor/XHRProxy.min.js"></script>
-<script src="./node_modules/ikagaka.nar.js/vendor/WMDescript.js"></script>
-<script src="./node_modules/ikagaka.nar.js/Nar.js"></script>
-<script src="./node_modules/surfaces_txt2yaml/lib/surfaces_txt2yaml.js"></script>
-<script src="./node_modules/underscore/underscore-min.js"></script>
-<script src="./node_modules/zepto/zepto.min.js"></script>
-<script src="./SurfaceUtil.js"></script>
-<script src="./Surface.js"></script>
-<script src="./Shell.js"></script>
-```
-
+# cuttlebone.Shell
 
 ## new Shell(directory: { [filepath: string]: ArrayBuffer; }): ShellObject
 
@@ -114,5 +92,3 @@ yen-eタイミングのアニメーションを再生します。
 
 talkタイミングのカウンタを進め、指定回数呼び出されるとtalkタイミングのアニメーションを再生します。
 
-
-# Balloon
