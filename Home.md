@@ -4,8 +4,8 @@ mkdir helloworld
 cd helloworld
 npm install -g bower
 bower install cuttlebone
-bower install Narazaka/surfaces_txt2yaml
-bower install narloader#fc0f19a3e854c31c81aa5b7141b509d7d9165134
+bower install surfaces_txt2yaml
+bower install narloader
 bower install lodash
 bower install zepto
 touch index.html
