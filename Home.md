@@ -63,7 +63,7 @@ $(function(){
 </script>
 ```
 
-# ビルド方法
+# 開発者向けセットアップ＆ビルド方法
 
 ```bash
 git clone https://github.com/Ikagaka/cuttlebone.git
