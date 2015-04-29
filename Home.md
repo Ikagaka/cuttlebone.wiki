@@ -68,6 +68,9 @@ $(function(){
 ```bash
 git clone https://github.com/Ikagaka/cuttlebone.git
 cd cuttlebone
+npm install -g grunt-cli
+npm install -g bower
+npm install -g tsd
 npm run init
 ```
 
