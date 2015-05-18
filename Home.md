@@ -9,7 +9,7 @@ cuttleboneは伺かのシェル描画エンジンです。
 mkdir helloworld
 cd helloworld
 npm install -g bower
-bower install cuttlebone
+bower install cuttlebone narloader zepto
 touch index.html
 ```
 
@@ -22,7 +22,7 @@ touch index.html
 <script src="bower_components/narloader/NarLoader.js"></script>
 <script src="bower_components/surfaces_txt2yaml/lib/surfaces_txt2yaml.js"></script>
 <script src="bower_components/zepto/zepto.min.js"></script>
-<script src="bower_components/cuttlebone/release/cuttlebone.js"></script>
+<script src="bower_components/cuttlebone/lib/cuttlebone.js"></script>
 <script>
 $(function(){
   var nmdmgr = new cuttlebone.Shell.NamedManager();
