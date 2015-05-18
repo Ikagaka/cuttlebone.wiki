@@ -10,14 +10,10 @@ mkdir helloworld
 cd helloworld
 npm install -g bower
 bower install cuttlebone
-bower install surfaces_txt2yaml
-bower install narloader
-bower install lodash
-bower install zepto
 touch index.html
 ```
 
-烏賊の内容が`index.html`でゴーストを表示するための最小のサンプルコードです。
+次の内容が`index.html`でゴーストを表示するための最小のサンプルコードです。
 
 ```html
 <script src="bower_components/bluebird/js/browser/bluebird.min.js"></script>
@@ -25,7 +21,6 @@ touch index.html
 <script src="bower_components/jszip/dist/jszip.min.js"></script>
 <script src="bower_components/narloader/NarLoader.js"></script>
 <script src="bower_components/surfaces_txt2yaml/lib/surfaces_txt2yaml.js"></script>
-<script src="bower_components/lodash/lodash.min.js"></script>
 <script src="bower_components/zepto/zepto.min.js"></script>
 <script src="bower_components/cuttlebone/release/cuttlebone.js"></script>
 <script>
@@ -68,10 +63,9 @@ $(function(){
 ```bash
 git clone https://github.com/Ikagaka/cuttlebone.git
 cd cuttlebone
-npm install -g grunt-cli
 npm install -g bower
 npm install -g tsd
 npm run init
+npm run start
+npm run demo
 ```
-
-そして[localhost:8888/test/](http://localhost:8888/test/)を開いてください。
