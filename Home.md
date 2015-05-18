@@ -17,7 +17,7 @@ touch index.html
 
 ```html
 <script src="bower_components/bluebird/js/browser/bluebird.min.js"></script>
-<script src="bower_components/encoding-japanese/encoding.js"></script>
+<script src="bower_components/encoding-japanese/encoding.min.js"></script>
 <script src="bower_components/jszip/dist/jszip.min.js"></script>
 <script src="bower_components/narloader/NarLoader.js"></script>
 <script src="bower_components/surfaces_txt2yaml/lib/surfaces_txt2yaml.js"></script>
