@@ -1,3 +1,8 @@
+2015-12-10: この内容は古いのでreadme.mdを診てください
+
+
+
+
 # cuttlebone
 cuttleboneは伺かのシェル描画エンジンです。
 旧[Named.js](https://github.com/Ikagaka/Named.js/)と
